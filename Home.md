@@ -1,4 +1,4 @@
-Welcome to the Affordable-Care-Act wiki!
+# Welcome to the Affordable-Care-Act wiki!
 
 **Linear Regression Analysis: Medicaid’s Effect on U.S. BMI**
 
@@ -22,5 +22,5 @@ Miller’s "The Long-Term Effects of Early Life Medicaid Coverage," (2014) also 
 
 The aforementioned studies all will all be helpful to this research project. While the factors presented in some of the studies do not directly correlate to the dependent variable, the correlation between some factors, such as depression and obesity, can be a good indicator of a person’s overall health.
 
-**4.0 Hypothesis **
+**4.0 Hypothesis** 
 The null hypothesis is that there is not any effect of Medicaid on BMI. The alternative hypothesis is that there is an effect of Medicaid on BMI, which is consistent with the modern research. In this research, the findings typically demonstrate a positive correlation between individuals with Medicaid and low BMI.
