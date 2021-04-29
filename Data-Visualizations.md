@@ -1,0 +1,1 @@
+![Spending by age group](https://github.com/jessicachitkuer/MedicaidRegressionAnalysis/blob/BySort/healthcarespendingperagegroup.png)
