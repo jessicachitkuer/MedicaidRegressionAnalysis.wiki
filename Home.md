@@ -25,10 +25,10 @@ Miller’s "The Long-Term Effects of Early Life Medicaid Coverage," (2014) also 
 
 The aforementioned studies all will all be helpful to this research project. While the factors presented in some of the studies do not directly correlate to the dependent variable, the correlation between some factors, such as depression and obesity, can be a good indicator of a person’s overall health.
 
-#### 4.0 Hypothesis
+### 4.0 Hypothesis
 The null hypothesis is that there is not any effect of Medicaid on BMI. The alternative hypothesis is that there is an effect of Medicaid on BMI, which is consistent with the modern research. In this research, the findings typically demonstrate a positive correlation between individuals with Medicaid and low BMI.
 
-#### 5.0 Additional Research
+### 5.0 Additional Research
 In the second iteration of this model, we would be interested to explore the effect on prediction accuracy of utilizing different machine learning algorithms (eg. Random Forest, KNN) in addition to decision tree. In addition, while we completed a linear regression analysis and basic principal component analysis (PCA) to better understand which variables maximize the variance of the data, we would like to further this analysis to explore the effects of additional variables available in the NLSY dataset such as preexisting conditions, use of tobacco, and pregnancy. We would employ fuzzy matching so that the end user does not need to enter the symptoms exactly to produce an accurate output, and would like to design a user-friendly interface to interact with the predictive feature of the tool.
 
 ![Insurance Type Breakdown: All Ages](https://github.com/jessicachitkuer/MedicaidRegressionAnalysis/blob/BySort/type%20of%20insurance.png)
