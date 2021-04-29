@@ -1,15 +1,18 @@
-# Welcome to the Affordable-Care-Act wiki!
+Welcome to the Wiki of this Linear Regression Analysis! 
 
-**Linear Regression Analysis: Medicaid’s Effect on U.S. BMI**
+### Linear Regression Analysis: Medicaid’s Effect on U.S. BMI
 
 Regression analysis is an important statistical method for the analysis of medical data. It enables the identification and characterization of relationships among multiple factors. It also enables the identification of prognostically relevant risk factors and the calculation of risk scores for individual prognostication.
 
-**2.0 Motivation**
+### 1.0 Introduction
+Using data from the 1979 - 2014 NLSY Investigator, the effects of government-funded health insurance on the lives of Americans is analyzed. In this analysis, health insurance is controlled, leading to the observation that there is an increasing trend in BMI.
+
+### 2.0 Motivation
 Looking at the effects Medicaid has had on United States health is especially important when it provides medical care to four out of ten American children, pays for the care of two thirds of the people in nursing homes, and provides for ten million children and adults with physical and mental disabilities, according to the New York Times. It accounts also for sixty percent of U.S. federal funding. 
 While many assume that Medicaid is expensive in every state, Illinois spending per person was well below the U.S. average for all major eligibility groups and spending per enrollee of $4,682 according to Voices for Illinois Children. If block grants were passed to all the states, Illinois and many other states would have to reduce Medicaid spending, number of programs being covered, and enrollment. With low spending on Medicaid being so prevalent already, it is important to study the impact on low-income, disabled, and children in Illinois. 
 Medicaid is a topic that is of recent interest to this new presidential administration. With the current president threatening to repeal President Obama’s Affordable Care Act (ACA), looking at the results that Medicaid has had on the United States health is important. As one party is discrediting its return on (taxpayer dollars) investment, it is critical to review how government funded health insurance have impacted the well-being of Americans. 
 
-**3.0 Literature Review**
+### 3.0 Literature Review
 In 2008, the Oregon Health Insurance Experiment revolutionized the scientific community's view of the effects of Medicaid because it was the first time Medicaid had been assessed through a random-lottery selection. Out of approximately 90,000 people, 25,169 individuals that included children, pregnant women, the disabled, and families,  received one year of insurance. It not only gave pertinent data about Medicaid, but it also demonstrated what kind of results could be gathered from such a large scale experiment. From the experiment, Baicker and Finkelstein (2016) discovered that Medicaid improved the participant's financial security and decreased depression. However, there was no statistically significant evidence for "better physical health, employment rates, or earnings." Baicker and Finkelstein's (2016) results of health care utilization, labor market outcomes, income, and depression can be used for comparison in this study. While this experiment does not directly address BMI, the factors being studied all affect a person's BMI. 
 
 Despite using a random-lottery selection, there will never be a perfect group that represents the United States population as a whole. While the experiment is the closest representation of an ideal sampling of data, one could assume that the action of deciding who receives and does not receive Medicaid is unethical. However, most of the people in the experiment were low-income uninsured adults. It is arguable that they would have never had the opportunity of obtaining any insurance or the benefits associated without the experiment. The benefits of this experiment outweighed the cost-- through this experiment, results were shared with policymakers, impacting healthcare policy direction.
@@ -22,5 +25,8 @@ Miller’s "The Long-Term Effects of Early Life Medicaid Coverage," (2014) also 
 
 The aforementioned studies all will all be helpful to this research project. While the factors presented in some of the studies do not directly correlate to the dependent variable, the correlation between some factors, such as depression and obesity, can be a good indicator of a person’s overall health.
 
-**4.0 Hypothesis** 
+#### 4.0 Hypothesis
 The null hypothesis is that there is not any effect of Medicaid on BMI. The alternative hypothesis is that there is an effect of Medicaid on BMI, which is consistent with the modern research. In this research, the findings typically demonstrate a positive correlation between individuals with Medicaid and low BMI.
+
+#### 5.0 Additional Research
+In the second iteration of this model, we would be interested to explore the effect on prediction accuracy of utilizing different machine learning algorithms (eg. Random Forest, KNN) in addition to decision tree. In addition, while we completed a linear regression analysis and basic principal component analysis (PCA) to better understand which variables maximize the variance of the data, we would like to further this analysis to explore the effects of additional variables available in the NLSY dataset such as preexisting conditions, use of tobacco, and pregnancy. We would employ fuzzy matching so that the end user does not need to enter the symptoms exactly to produce an accurate output, and would like to design a user-friendly interface to interact with the predictive feature of the tool.
